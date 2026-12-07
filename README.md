@@ -14,7 +14,7 @@ Data scientist. I like turning messy data into something people can actually use
 - Generated **synthetic sequences** to augment the scarce real data, and compared the models statistically.
 
 ### 🃏 Ding: learn German der/die/das by swiping
-**[Try it →](https://ding-der-die-das.expo.app)** (open on your phone)
+**[Try it →](https://ding-der-die-das.expo.app)** (it also works on your phone!)
 
 - Swipe a card right/left/down for *der/die/das*, with Leitner-style spaced repetition and three game modes.
 - **240 A1 nouns**, each article cross-checked across three sources (Goethe-Institut list, German and English Wiktionary) with a Python pipeline that flags any disagreement for review.
