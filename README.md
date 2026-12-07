@@ -22,4 +22,4 @@ Data scientist. I like turning messy data into something people can actually use
 
 ---
 
-📫 [LinkedIn](www.linkedin.com/in/javier-montoya-gutierrez-de-ravé-234402b4)
+📫 [LinkedIn](https://www.linkedin.com/in/javier-montoya-gutierrez-de-ravé-234402b4)
